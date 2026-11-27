@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatcut": {
+      "type": "http",
+      "url": "https://api.chatcut.io/api/external-mcp/claude"
+    }
+  }
+}
